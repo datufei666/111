@@ -732,6 +732,43 @@ table.users-table td:nth-child(3) .chip { white-space: nowrap; }
 }
 
 /* React/Next additions */
+.matrix-wrap { max-height: 620px; }
+table.matrix-table { min-width: 760px; }
+table.matrix-table th, table.matrix-table td { vertical-align: middle; }
+table.matrix-table th:first-child, table.matrix-table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: #0d141c;
+  min-width: 230px;
+}
+table.matrix-table th { background: #0d141c; }
+.matrix-yes { color: var(--accent); font-size: 15px; font-weight: 900; }
+.matrix-no { color: var(--faint); font-size: 13px; }
+.matrix-reserved { color: var(--amber); font-size: 10px; font-weight: 700; }
+.role-option-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 13px;
+  background: rgba(8, 13, 20, 0.4);
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  transition: border-color 160ms var(--ease), background 160ms var(--ease);
+}
+.role-option-card.selected {
+  border-color: rgba(45, 212, 191, 0.45);
+  background: rgba(45, 212, 191, 0.06);
+}
+.role-option-card.blocked { opacity: 0.55; }
+.simulator-result {
+  border-radius: 14px;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  background: rgba(8, 13, 20, 0.55);
+}
+.simulator-result.allowed { border-color: rgba(52, 211, 153, 0.35); background: rgba(52, 211, 153, 0.06); }
+.simulator-result.denied { border-color: rgba(251, 113, 133, 0.35); background: rgba(251, 113, 133, 0.06); }
 .btn.active {
   background: rgba(45, 212, 191, 0.14);
   border-color: rgba(45, 212, 191, 0.35);

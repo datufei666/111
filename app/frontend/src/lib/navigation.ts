@@ -29,6 +29,14 @@ export const NAV_GROUPS: NavGroup[] = [
     ]
   },
   {
+    title: "RBAC 模块",
+    items: [
+      { label: "权限矩阵", href: "/rbac/matrix", icon: "grid", permission: "role:definition:read", match: "/rbac/matrix" },
+      { label: "权限模拟器", href: "/rbac/simulator", icon: "key", permission: "role:definition:read", match: "/rbac/simulator" },
+      { label: "角色分配", href: "/rbac/assign", icon: "users", permission: "user:role:assign", match: "/rbac/assign" }
+    ]
+  },
+  {
     title: "组织与安全",
     items: [
       { label: "机构与校区", href: "/institutions", icon: "building", permission: "platform:institution:read", match: "/institutions" },
@@ -45,6 +53,9 @@ export const ROUTE_META: Record<string, { title: string; breadcrumb: string }> =
   "/roles": { title: "角色管理", breadcrumb: "用户与角色" },
   "/roles/new": { title: "新建机构角色", breadcrumb: "角色管理" },
   "/permission-catalog": { title: "权限目录", breadcrumb: "用户与角色" },
+  "/rbac/matrix": { title: "RBAC 权限矩阵", breadcrumb: "RBAC 模块" },
+  "/rbac/simulator": { title: "有效权限模拟器", breadcrumb: "RBAC 模块" },
+  "/rbac/assign": { title: "RBAC 角色分配", breadcrumb: "RBAC 模块" },
   "/platform-users": { title: "平台用户", breadcrumb: "用户与角色" },
   "/platform-users/new": { title: "创建平台用户", breadcrumb: "平台用户" },
   "/institutions": { title: "机构与校区", breadcrumb: "组织与安全" },

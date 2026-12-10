@@ -19,6 +19,7 @@ from .api.routers.organizations import router as organizations_router
 from .api.routers.permissions import router as permissions_router
 from .api.routers.platform_users import router as platform_users_router
 from .api.routers.roles import router as roles_router
+from .rbac.router import router as rbac_router
 
 
 @asynccontextmanager
@@ -47,6 +48,7 @@ app.include_router(institution_users_router)
 app.include_router(roles_router)
 app.include_router(organizations_router)
 app.include_router(audit_router)
+app.include_router(rbac_router)
 
 
 @app.exception_handler(AppError)
